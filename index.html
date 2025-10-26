@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-R">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aplikasi To-Do List Karyawan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="profile-container">
+      <h1 id="user-name">Muhammad Dafa Choirudin</h1>
+      <p id="user-position">Jabatan : FSD Batch 17</p>
+    </div>
+    <div class="time-container">
+      <p id="current-time"></p>
+    </div>
+  </header>
+
+  <main>
+    
+    <section class="input-section">
+      <h2>Buat Tugas Baru</h2>
+      
+      <form id="task-form">
+        
+        <label for="task-input">Tuliskan Tugas: </label>
+        <textarea id="task-input" placeholder="Tuliskan tugas Anda di sini..."></textarea>
+        
+        <label for="task-priority">Prioritas: </label>
+        <select id="task-priority">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+        </select>
+        
+        <label for="task-deadline">Tenggat Waktu (Deadline):</label>
+        <input type="date" id="task-deadline">
+
+        <button id="btn-submit" type="submit">Tambah Tugas</button>
+      
+      </form>
+    </section>
+
+    <section class="list-section">
+      <div class="list-header">
+        <h2>To Do</h2>
+        <button id="btn-delete-all">Hapus Semua</button>
+      </div>
+
+      <small class="list-legend">*Tugas berwarna merah berarti terlambat (overdue).</small>
+      
+      <ul id="todo-list-container">
+        </ul>
+    </section>
+
+    <section class="list-section">
+      <h2>Done</h2>
+      
+      <ul id="done-list-container">
+        </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Muhammad Dafa Choirudin || 17068</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
